@@ -51,4 +51,5 @@ I used Generative AI tools, including ChatGPT, as a learning assistant throughou
 ## Link to the Project Notebooks<br>
 
 **Google Drive Portfolio:**<br>
+https://drive.google.com/drive/folders/1voaz-0ueDPesjaRYIe4b_d9TAsnkc9rT?usp=sharing
 
